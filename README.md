@@ -7,7 +7,7 @@
 - 在线库（私有）：<https://github.com/Drmiss/Q2-Unlock-Library>
 - 库体量：580 MB（162 个文件，含文档与校验表），不含 GB 级固件；固件与工具链在 `MANIFEST.md` 里按路径索引
 - 原工作目录（未改动）：`E:\doubao\q2`
-- 入库范围：**除 1 个 128 MB 的 recovery 原始镜像外全部入仓**（该镜像超 GitHub 单文件 100 MB 硬限制，改放 Release 附件）；boot.img、TWRP/橙狐 zip、CarWith/CarLink 安装包都在库里
+- 入库范围：仓库 **158 个文件 / 230.7 MB**（文档、脚本、4 个 boot.img、CarWith 模块 zip、seccfg/preloader/lk 等全部小件）；另外 5 个大件走 Release：[assets-v1](https://github.com/Drmiss/Q2-Unlock-Library/releases/tag/assets-v1)（橙狐/TWRP 的 zip、CarWith/CarLink 安装包、128 MB recovery 原始镜像，合计 349.1 MB）
 
 > ⚠️ 本库含**设备专属**的 seccfg、preloader、boot、lk 镜像与 DA。它们只对这台机器、这套版本有效，**不要刷到别的机器**。刷写前务必先备份自己的对应分区。
 

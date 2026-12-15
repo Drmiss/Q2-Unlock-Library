@@ -67,5 +67,15 @@ Get-ChildItem -Recurse -File | Where-Object { $_.Name -ne 'SHA256SUMS.txt' } | F
 # 无输出 = 全一致
 ```
 
-注意：校验表覆盖**本机全库 162 个文件**，其中只有 1 个没进仓库——`files/recovery/recovery_orangeFox-3.5.2_11.img`（128 MB，超 GitHub 单文件 100 MB 硬限制，从 GitHub 克隆后这 1 条会报缺失，属正常；该镜像内容等同 `orangefox.zip` 解包后的 `recovery.img`）。
+注意：校验表覆盖**本机全库 162 个文件**，其中 5 个不在仓库里，放在 Release [assets-v1](https://github.com/Drmiss/Q2-Unlock-Library/releases/tag/assets-v1)：
+
+| 走 Release 的文件 | 大小 | 原因 |
+| --- | --- | --- |
+| `files/recovery/recovery_orangeFox-3.5.2_11.img` | 128.0 MB | 超 GitHub 单文件 100 MB 硬限 |
+| `files/recovery/orangefox.zip` | 56.7 MB | REST blob 单请求超限（实测 39.5 MB 可过、53.9 MB 报 422） |
+| `files/recovery/twrp12-Color597.zip` | 56.6 MB | 同上 |
+| `files/app/com.miui.carlink_4.0.25.apk` | 53.9 MB | 同上 |
+| `files/modules/carwith-privapp/.../CarWith.apk` | 53.9 MB | 同上 |
+
+从 GitHub 克隆后校验时，这 5 条会报缺失，**属正常**；下载 Release 里对应附件覆盖回本地即可恢复一致。
 
