@@ -1,7 +1,9 @@
 # GitHub REST blob 接口对单次请求有大小硬限（实测 39.5 MB 可过、53.9 MB 报 422），
-# 下面这些改放 Release 附件（tag: assets-v1），README/MANIFEST 有说明。
+# 下列大件改放 Release 附件（tag: assets-v1），README/MANIFEST 有说明。
 files/recovery/recovery_orangeFox-3.5.2_11.img
 files/recovery/orangefox.zip
 files/recovery/twrp12-Color597.zip
+# 小米 CarWith 专有软件：已从公开仓库与 Release 全线下架，仅本机保留
 files/app/com.miui.carlink_4.0.25.apk
 files/modules/carwith-privapp/system/system_ext/priv-app/CarWith/CarWith.apk
+files/modules/CarWith系统化_Magisk模块.zip

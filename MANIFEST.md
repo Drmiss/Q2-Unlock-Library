@@ -67,15 +67,23 @@ Get-ChildItem -Recurse -File | Where-Object { $_.Name -ne 'SHA256SUMS.txt' } | F
 # 无输出 = 全一致
 ```
 
-注意：校验表覆盖**本机全库 162 个文件**，其中 5 个不在仓库里，放在 Release [assets-v1](https://github.com/Drmiss/Q2-Unlock-Library/releases/tag/assets-v1)：
+注意：校验表覆盖**本机全库 162 个文件**，其中 6 个不在仓库里：
 
-| 走 Release 的文件 | 大小 | 原因 |
+**放 Release [assets-v1](https://github.com/Drmiss/Q2-Unlock-Library/releases/tag/assets-v1)（3 件，241.3 MB）**
+
+| 文件 | 大小 | 原因 |
 | --- | --- | --- |
 | `files/recovery/recovery_orangeFox-3.5.2_11.img` | 128.0 MB | 超 GitHub 单文件 100 MB 硬限 |
 | `files/recovery/orangefox.zip` | 56.7 MB | REST blob 单请求超限（实测 39.5 MB 可过、53.9 MB 报 422） |
 | `files/recovery/twrp12-Color597.zip` | 56.6 MB | 同上 |
-| `files/app/com.miui.carlink_4.0.25.apk` | 53.9 MB | 同上 |
-| `files/modules/carwith-privapp/.../CarWith.apk` | 53.9 MB | 同上 |
 
-从 GitHub 克隆后校验时，这 5 条会报缺失，**属正常**；下载 Release 里对应附件覆盖回本地即可恢复一致。
+**已下架、仅本机保留（3 件，160.1 MB）**
+
+| 文件 | 大小 | 说明 |
+| --- | --- | --- |
+| `files/app/com.miui.carlink_4.0.25.apk` | 53.9 MB | 小米 CarWith 专有软件，2026-12-15 从仓库与 Release 下架 |
+| `files/modules/carwith-privapp/.../CarWith.apk` | 53.9 MB | 同上（APK 本体，模块外壳脚本仍保留在仓库里） |
+| `files/modules/CarWith系统化_Magisk模块.zip` | 39.5 MB | 内嵌上面那个 APK，一并下架 |
+
+从 GitHub 克隆后校验时，这 6 条会报缺失，**属正常**：前 3 条去 Release 下载，后 3 条需自备小米 CarWith 安装包（本机 `E:\doubao\q2\carwith` 有原件）。
 

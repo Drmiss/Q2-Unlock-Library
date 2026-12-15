@@ -13,7 +13,7 @@
 | mtkclient | `MANIFEST.md` 索引（未复制） | 开源社区 BROM/DA 工具 | GPL-3.0 |
 | TWRP / OrangeFox | `files\recovery\` | Team Win / OrangeFox 社区 | GPL 系，保留原作者署名 |
 | Magisk v27.0 | `files\magisk\` | topjohnwu/Magisk | GPL-3.0 |
-| CarWith（`com.miui.carlink` 4.0.25） | `files\app\`、`files\modules\carwith-privapp` | 小米 | **专有软件**，仅个人设备自用，不要再分发 |
+| CarWith（`com.miui.carlink` 4.0.25） | `files\app\`、`files\modules\carwith-privapp` | 小米 | **专有软件**。2026-12-15 已从公开仓库与 Release 下架，仅本机保留，仓库不再分发 |
 | HyperOS 4 移植包 | 未收录（见 MANIFEST） | 第三方移植作者，非 realme/小米官方 | 非官方包，版权归原厂 |
 | realme 官方固件（C.17 / F.11 / F.07） | 未收录（见 MANIFEST） | realme 官方 | 原厂版权 |
 | Zadig / UsbDk | `files\drivers\` | 开源 USB 工具 | 各自上游许可 |

@@ -4,10 +4,11 @@
 每条结论都对应本机（SN `H6495T9LU4YD99JF`）的实测回执，不是抄来的通用教程。
 
 - 建库时间：2026-12-15
-- 在线库（私有）：<https://github.com/Drmiss/Q2-Unlock-Library>
+- 在线库（已公开）：<https://github.com/Drmiss/Q2-Unlock-Library>
 - 库体量：580 MB（162 个文件，含文档与校验表），不含 GB 级固件；固件与工具链在 `MANIFEST.md` 里按路径索引
 - 原工作目录（未改动）：`E:\doubao\q2`
-- 入库范围：仓库 **158 个文件 / 230.7 MB**（文档、脚本、4 个 boot.img、CarWith 模块 zip、seccfg/preloader/lk 等全部小件）；另外 5 个大件走 Release：[assets-v1](https://github.com/Drmiss/Q2-Unlock-Library/releases/tag/assets-v1)（橙狐/TWRP 的 zip、CarWith/CarLink 安装包、128 MB recovery 原始镜像，合计 349.1 MB）
+- 入库范围：仓库 **157 个文件 / 191.2 MB**（文档、脚本、4 个 boot.img、seccfg/preloader/lk 等）；另外 3 个大件走 Release：[assets-v1](https://github.com/Drmiss/Q2-Unlock-Library/releases/tag/assets-v1)（橙狐/TWRP 的 zip、128 MB recovery 原始镜像，合计 241.3 MB）
+- **小米 CarWith（`com.miui.carlink`）已下架**：仓库与 Release 都不再提供其 APK 及内嵌它的模块 zip，需自备安装包
 
 > ⚠️ 本库含**设备专属**的 seccfg、preloader、boot、lk 镜像与 DA。它们只对这台机器、这套版本有效，**不要刷到别的机器**。刷写前务必先备份自己的对应分区。
 
@@ -67,9 +68,9 @@ Q2-Unlock-Library\
     ├─ vbmeta\           主/vbmeta_system/vbmeta_vendor 头部与 flags=3 版本
     ├─ recovery\         橙狐 3.5.2_11、橙狐 zip、TWRP Color597 zip
     ├─ magisk\           Magisk v27.0 APK
-    ├─ modules\          q2_bootguard(v31) / q2_perf / 已废弃 bootlock / 音量键替代 / CarWith
+    ├─ modules\          q2_bootguard(v31) / q2_perf / 已废弃 bootlock / 音量键替代 / CarWith 模块外壳（APK 已下架）
     ├─ drivers\          自签 WinUSB 驱动、UsbDk、Zadig
-    └─ app\              com.miui.carlink 4.0.25（CarWith 本体）
+    └─ app\              com.miui.carlink 4.0.25（已下架，仅本机保留）
 ```
 
 ## 快速开始
