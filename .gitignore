@@ -1,0 +1,11 @@
+# 超过 20 MB 的镜像/安装包不入库（本地保留，位置见 MANIFEST.md）
+files/recovery/recovery_orangeFox-3.5.2_11.img
+files/recovery/orangefox.zip
+files/recovery/twrp12-Color597.zip
+files/app/com.miui.carlink_4.0.25.apk
+files/modules/carwith-privapp/system/system_ext/priv-app/CarWith/CarWith.apk
+files/modules/CarWith系统化_Magisk模块.zip
+files/boot/boot-C17-magisk27-keepverity.img
+files/boot/boot-C17-stock.img
+files/boot/boot-F11-magisk27-keepverity.img
+files/boot/boot-F11-stock.img

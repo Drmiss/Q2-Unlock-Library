@@ -1,0 +1,6 @@
+id=carwith_systemize
+name=CarWith 系统化 (小米车机互联)
+version=v1.0
+versionCode=1
+author=Doubao
+description=把小米 CarWith(com.miui.carlink 4.0.25) 安装为系统 priv-app，并补齐 privileged 权限白名单，使车机互联功能可用。

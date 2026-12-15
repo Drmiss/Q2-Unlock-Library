@@ -1,0 +1,36 @@
+[Version]
+Signature="$Windows NT$"
+Class=USBDevice
+ClassGuid={88BAE032-5A81-49f0-BC3D-A4FF138216D6}
+Provider=%MFG%
+DriverVer=12/14/2026,1.0.1.0
+CatalogFile=mtkwu.cat
+
+[Manufacturer]
+%MFG%=MTK,NTamd64
+
+[MTK.NTamd64]
+%DEV%=WINUSB_Install, USB\VID_22D9&PID_0006
+%DEV%=WINUSB_Install, USB\VID_0E8D&PID_0003
+%DEV%=WINUSB_Install, USB\VID_0E8D&PID_2000
+%DEV%=WINUSB_Install, USB\VID_0E8D&PID_2001
+%DEV%=WINUSB_Install, USB\VID_0E8D&PID_20FF
+%DEV%=WINUSB_Install, USB\VID_22D9&PID_0003
+
+[WINUSB_Install]
+Include=winusb.inf
+Needs=WINUSB.NT
+
+[WINUSB_Install.Services]
+Include=winusb.inf
+Needs=WINUSB.NT.Services
+
+[WINUSB_Install.HW]
+AddReg=Dev_AddReg
+
+[Dev_AddReg]
+HKR,,DeviceInterfaceGUIDs,0x10000,"{A5DCBF10-6530-11D2-901F-00C04FB951ED}"
+
+[Strings]
+MFG="MTK Local"
+DEV="MTK BROM WinUSB"

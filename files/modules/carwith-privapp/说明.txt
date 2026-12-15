@@ -1,0 +1,13 @@
+CarWith 系统化模块 v1.0
+
+作用: 把小米 CarWith(com.miui.carlink 4.0.25, 与系统同平台签名) 放到
+     /system_ext/priv-app/CarWith/CarWith.apk，并附带 privapp 权限白名单。
+
+使用:
+ 1. 手机已 root(Magisk)
+ 2. Magisk -> 模块 -> 从本地安装 -> 选本 zip
+ 3. 重启
+ 4. 若之前用 adb 装过普通应用版本，先执行: adb uninstall com.miui.carlink
+    (或在 设置-应用 里卸载)，避免 /data 旧版本覆盖系统版本
+
+卸载: Magisk 里移除模块后重启

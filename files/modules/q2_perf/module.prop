@@ -1,0 +1,6 @@
+id=q2_perf
+name=Q2 内存调优（zram 3GB + swappiness 100）
+version=v1.0
+versionCode=1
+author=Doubao
+description=针对 realme Q2 HyperOS 移植包的内存调优：zram 由 6GB 缩到 3GB（原厂同 RAM 规格的配置），swappiness 由 160 降到 100，降低换页抖动。不修改任何只读分区。

@@ -1,0 +1,19 @@
+音量+ 替代模块（双击电源键）
+
+背景：realme Q2 HyperOS 移植包的内核 mtk-kpd 驱动只实现了音量-，
+设备树里 keypad,volume-up=<2 1 0> 定义齐全，但从未注册 EINT 1，
+所以音量+ 按键在内核层完全没有信号，用户态无法直接读取。
+
+本模块方案：监听 /dev/input/event1 的 KEY_POWER，检测双击（间隔 <=400ms），
+补发 KEYCODE_VOLUME_UP，从而用软件方式找回音量+。
+
+使用：
+1. Magisk 里安装本 zip，或直接把目录放进 /data/adb/modules/volup_powerfix
+2. 重启后生效；日志在 /data/adb/volup_fix.log
+3. 双击电源键 = 音量+1
+
+注意：
+- 双击电源键会同时触发系统的电源键行为（亮/熄屏，或双击相机）。
+  建议在 设置 → 快捷手势 里关掉「双击电源键打开相机」，避免误开相机。
+- 阈值在 service.sh 顶部 THRESHOLD=400，改小更灵敏，改大更防误触。
+- 卸载模块即可完全恢复原状，不修改任何系统文件。

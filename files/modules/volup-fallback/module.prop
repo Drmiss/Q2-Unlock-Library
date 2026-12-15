@@ -1,0 +1,6 @@
+id=volup_powerfix
+name=音量+ 替代（双击电源键）
+version=v1.0
+versionCode=1
+author=Doubao
+description=realme Q2 HyperOS 移植包的 mtk-kpd 驱动缺失音量+ 按键支持（未注册 EINT 1）。本模块用双击电源键补发 KEYCODE_VOLUME_UP，作为音量+ 的替代入口。不修改任何系统文件。

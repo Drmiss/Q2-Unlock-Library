@@ -1,0 +1,6 @@
+id=q2_bootlock
+name=Q2 开机锁屏守卫（开机后立即熄屏）
+version=v1.0
+versionCode=1
+author=Doubao
+description=开机完成 4 秒后主动熄屏，避免"只有壁纸、锁屏时钟未渲染"的中间态被当成已解锁。按电源键唤醒后显示完整锁屏。删除本模块即恢复原行为。

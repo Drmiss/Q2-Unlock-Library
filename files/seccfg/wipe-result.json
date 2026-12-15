@@ -1,0 +1,7 @@
+{
+  "erase": {
+    "metadata": true,
+    "userdata": true,
+    "md_udc": true
+  }
+}
