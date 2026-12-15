@@ -67,6 +67,5 @@ Get-ChildItem -Recurse -File | Where-Object { $_.Name -ne 'SHA256SUMS.txt' } | F
 # 无输出 = 全一致
 ```
 
-注意：校验表覆盖**本机全库 162 个文件**，其中包括 10 个未入库 GitHub 的大件（4 个 boot.img、recovery 镜像与 zip、CarWith/CarLink 安装包）。
-从 GitHub 克隆下来校验时，这 10 条会报缺失，**属正常**——它们按 `.gitignore` 留在本机，位置见本文件第一、二节。
+注意：校验表覆盖**本机全库 162 个文件**，其中只有 1 个没进仓库——`files/recovery/recovery_orangeFox-3.5.2_11.img`（128 MB，超 GitHub 单文件 100 MB 硬限制，从 GitHub 克隆后这 1 条会报缺失，属正常；该镜像内容等同 `orangefox.zip` 解包后的 `recovery.img`）。
 
