@@ -66,3 +66,7 @@ Get-ChildItem -Recurse -File | Where-Object { $_.Name -ne 'SHA256SUMS.txt' } | F
 } | Compare-Object (Get-Content .\SHA256SUMS.txt)
 # 无输出 = 全一致
 ```
+
+注意：校验表覆盖**本机全库 162 个文件**，其中包括 10 个未入库 GitHub 的大件（4 个 boot.img、recovery 镜像与 zip、CarWith/CarLink 安装包）。
+从 GitHub 克隆下来校验时，这 10 条会报缺失，**属正常**——它们按 `.gitignore` 留在本机，位置见本文件第一、二节。
+
